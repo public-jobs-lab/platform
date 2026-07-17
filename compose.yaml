@@ -1,0 +1,8 @@
+name: platform
+
+networks:
+  frontend:
+    driver: bridge
+
+  backend:
+    driver: bridge
